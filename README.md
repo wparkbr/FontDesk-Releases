@@ -1,12 +1,54 @@
-<h1><img src="./FontDesk.png" width="64" height="64" align="absmiddle" alt=""> Font Desk</h1>
+<h1 align="center"><img src="./FontDesk.png" alt="" width="54" height="54" align="absmiddle"> Font Desk 2.0.3</h1>
 
-Windows 설치 서체와 폴더에 모아 둔 서체를 함께 미리 보고 관리하는 포터블 앱입니다.
+<p align="center"><strong>내 문장에 맞는 서체를 찾고, 설치 전에 나란히 비교하세요.</strong></p>
 
-## 최신 버전 다운로드
+<p align="center">
+  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk.exe"><img src="./assets/2.0.3/download-exe.png" width="270" alt="Windows 실행 파일 다운로드 (EXE)"></a>
+  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk-2.0-portable.zip"><img src="./assets/2.0.3/download-zip.png" width="270" alt="앱과 한국어 설명서 다운로드 (ZIP)"></a>
+</p>
 
-- [FontDesk.exe 바로 다운로드](https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk.exe)
-- [실행 파일과 한국어 설명서가 포함된 ZIP 다운로드](https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk-2.0-portable.zip)
+<p align="center">Windows · .NET Framework 4.8 · 별도 설치 및 GitHub 로그인 불필요</p>
 
-Windows와 .NET Framework 4.8이 필요합니다. 실행 파일은 설치 과정 없이 바로 열 수 있습니다. ZIP을 받았다면 압축을 풀고 FontDesk.exe를 실행하세요.
+[FontDesk.exe](https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk.exe)를 바로 실행하세요. 한국어 사용 설명서가 필요하면 [ZIP 파일](https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk-2.0-portable.zip)을 내려받아 압축을 풀고 <code>FontDesk.exe</code>를 여세요.
 
-[버전별 변경 사항과 배포 파일](https://github.com/wparkbr/FontDesk-Releases/releases)
+![한글·라틴·한자와 입력한 글자 모두 지원 필터를 켠 Font Desk 전체 미리보기](./assets/2.0.3/gallery.png)
+
+## 한글과 외국어를 함께 쓸 때
+
+**전체 미리보기**에서 설치된 서체와 폴더에 모아 둔 미설치 서체를 한 화면에서 볼 수 있습니다. 문장을 입력하고 **한글 · 라틴 · 한자**를 함께 선택하세요. 선택한 문자군의 대표 글자를 모두 지원하는 서체가 남습니다. **입력한 글자 모두 지원**을 켜면 <code>São Paulo</code>의 <code>ã</code>처럼 실제 문장에 쓰인 글자까지 확인할 수 있습니다.
+
+## 같은 문장으로 서체 비교하기
+
+카드의 **＋ 비교**를 눌러 2~6개 스타일을 나란히 보세요. 한글과 라틴에 서로 다른 서체를 적용하고 크기, 자간, 기준선을 따로 조절할 수 있습니다. 마음에 드는 굵기는 즐겨찾기나 프로젝트에 담고, 견본은 PDF 또는 PNG로 저장하세요.
+
+![다크 모드에서 Atomy Latin, 바탕, 맑은 고딕, 굴림 네 가지 서체를 나란히 비교한 화면](./assets/2.0.3/compare.png)
+
+## 이미지 속 글자와 비슷한 서체 찾기
+
+이미지에서 글자 하나를 드래그하고 같은 글자를 입력하세요. Font Desk가 이 PC에서 글자 윤곽을 비교해 비슷한 후보를 최대 12개까지 보여 줍니다.
+
+**검색 폴더 열기**로 하위 폴더의 미설치 서체까지 검색할 수 있습니다. 결과에서 원하는 서체를 여러 개 체크하고 **선택 설치**를 누르면 현재 Windows 계정에 한꺼번에 설치됩니다.
+
+![이미지에서 소문자 g의 윤곽을 비교해 비슷한 서체를 찾은 결과](./assets/2.0.3/image-search.png)
+
+<details>
+<summary><strong>서체 상세 정보와 파일 관리 화면 보기</strong></summary>
+
+### 서체 정보와 파일 관리
+
+- **상세 정보**에서 제작사와 버전, 글리프를 살펴보고 직접 확인한 라이선스 조건과 출처를 기록하세요.
+- **중복 검사**로 같은 파일과 이름이 같은 다른 버전을 구분하세요.
+- **서체 옮기기**로 흩어진 서체 파일을 한 폴더로 이동하거나 다른 PC로 옮길 백업을 만드세요.
+
+![선택한 서체의 제작사, 버전, 굵기, 지원 문자와 글리프를 보여 주는 상세 정보](./assets/2.0.3/details.png)
+
+</details>
+
+---
+
+<p align="center">
+  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk.exe"><img src="./assets/2.0.3/download-exe.png" width="270" alt="Windows 실행 파일 다운로드 (EXE)"></a>
+  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk-2.0-portable.zip"><img src="./assets/2.0.3/download-zip.png" width="270" alt="앱과 한국어 설명서 다운로드 (ZIP)"></a>
+</p>
+
+[모든 릴리즈 보기](https://github.com/wparkbr/FontDesk-Releases/releases)
