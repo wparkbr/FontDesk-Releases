@@ -1,27 +1,31 @@
-<h1 align="center"><img src="./FontDesk.png" alt="" width="54" height="54" align="absmiddle"> Font Desk 2.0.6</h1>
+<h1 align="center"><img src="./FontDesk.png" alt="" width="54" height="54" align="absmiddle"> Font Desk 2.0.7</h1>
 
 <p align="center"><strong>내 문장에 맞는 서체를 찾고, 설치 전에 나란히 비교하세요.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk.exe"><img src="./assets/2.0.6/download-exe.png" width="270" alt="Windows 실행 파일 다운로드 (EXE)"></a>
-  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk-2.0-portable.zip"><img src="./assets/2.0.6/download-zip.png" width="270" alt="앱과 한국어 설명서 다운로드 (ZIP)"></a>
+  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk.exe"><img src="./assets/2.0.7/download-exe.png" width="270" alt="Windows 실행 파일 다운로드 (EXE)"></a>
+  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk-2.0-portable.zip"><img src="./assets/2.0.7/download-zip.png" width="270" alt="앱과 한국어 설명서 다운로드 (ZIP)"></a>
 </p>
 
 <p align="center">Windows · .NET Framework 4.8 · 별도 설치 및 GitHub 로그인 불필요</p>
 
 [FontDesk.exe](https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk.exe)를 바로 실행하세요. 한국어 사용 설명서가 필요하면 [ZIP 파일](https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk-2.0-portable.zip)을 내려받아 압축을 풀고 <code>FontDesk.exe</code>를 여세요.
 
-![한글·라틴·한자와 입력한 글자 모두 지원 필터를 켠 Font Desk 전체 미리보기](./assets/2.0.6/gallery.png)
+![한글·라틴·한자와 입력한 글자 모두 지원 필터를 켠 Font Desk 전체 미리보기](./assets/2.0.7/gallery.png)
 
 ## 자주 쓰는 문장을 저장하고 고르기
 
 미리보기 상단에서 **내 예문** 왼쪽의 드롭다운을 열고 저장한 예문을 고르세요. 이름 아래에 문장 앞부분이 표시되고 선택한 예문이 바로 적용됩니다. **기본** 표시는 다음 실행 때 불러올 문장에 남습니다.
 
-![드롭다운에 표시된 예문 이름과 첫 문장, 기본 표시](./assets/2.0.6/dropdown.png)
+![드롭다운에 표시된 예문 이름과 첫 문장, 기본 표시](./assets/2.0.7/dropdown.png)
 
 **예문 저장**을 눌러 이름을 붙여 두세요. **내 예문 → 기본 지정**으로 다음 실행 때 보여 줄 예문을 바꾸세요. 여러 줄도 저장할 수 있으며, 문장은 현재 PC의 Windows 계정에 보관됩니다.
 
-![내 예문에서 저장한 문장을 고르고 기본 예문을 지정하는 화면](./assets/2.0.6/samples.png)
+**내 예문**에서 왼쪽의 점 여섯 개를 잡고 위아래로 드래그하세요. 원하는 자리에 보라색 선이 나타나면 놓으세요. 저장한 순서가 모든 미리보기 드롭다운에 바로 반영되며, 앱을 다시 열어도 유지됩니다.
+
+![내 예문에서 손잡이로 문장을 이동할 때 나타나는 삽입 위치](./assets/2.0.7/dragging.png)
+
+**혼합 예문**은 맨 위에 고정됩니다. 새로 저장한 문장은 맨 아래에 추가됩니다. 손잡이에 초점을 두고 **↑** 또는 **↓** 키로도 순서를 바꿀 수 있습니다.
 
 ## 한글과 외국어를 함께 쓸 때
 
@@ -35,7 +39,7 @@
 
 **전체 미리보기**는 목록으로 시작하며, 2~4열 보기로 바꿀 수 있습니다. 서체 옆 **＋ 비교**를 눌러 2~6개 스타일을 담고 **나란히 비교**를 여세요. 서체 이름과 굵기는 왼쪽에, 같은 문장은 오른쪽에 한 행씩 정렬됩니다. 한글과 라틴에 서로 다른 서체를 적용하고 크기, 자간, 기준선을 따로 조절할 수 있습니다. 마음에 드는 굵기는 즐겨찾기나 프로젝트에 담고, 견본은 PDF 또는 PNG로 저장하세요.
 
-![다크 모드에서 Atomy Latin, 바탕, 맑은 고딕, 굴림 네 가지 서체를 나란히 비교한 화면](./assets/2.0.6/compare.png)
+![다크 모드에서 Atomy Latin, 바탕, 맑은 고딕, 굴림 네 가지 서체를 나란히 비교한 화면](./assets/2.0.7/compare.png)
 
 ## 이미지 속 글자와 비슷한 서체 찾기
 
@@ -43,7 +47,7 @@
 
 **검색 폴더 열기**로 하위 폴더의 미설치 서체까지 검색할 수 있습니다. 결과에서 원하는 서체를 여러 개 체크하고 **선택 설치**를 누르면 현재 Windows 계정에 한꺼번에 설치됩니다.
 
-![이미지에서 소문자 g의 윤곽을 비교해 비슷한 서체를 찾은 결과](./assets/2.0.6/image-search.png)
+![이미지에서 소문자 g의 윤곽을 비교해 비슷한 서체를 찾은 결과](./assets/2.0.7/image-search.png)
 
 <details>
 <summary><strong>서체 상세 정보와 파일 관리 화면 보기</strong></summary>
@@ -54,15 +58,15 @@
 - **중복 검사**로 같은 파일과 이름이 같은 다른 버전을 구분하세요.
 - **서체 옮기기**로 흩어진 서체 파일을 한 폴더로 이동하거나 다른 PC로 옮길 백업을 만드세요.
 
-![선택한 서체의 제작사, 버전, 굵기, 지원 문자와 글리프를 보여 주는 상세 정보](./assets/2.0.6/details.png)
+![선택한 서체의 제작사, 버전, 굵기, 지원 문자와 글리프를 보여 주는 상세 정보](./assets/2.0.7/details.png)
 
 </details>
 
 ---
 
 <p align="center">
-  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk.exe"><img src="./assets/2.0.6/download-exe.png" width="270" alt="Windows 실행 파일 다운로드 (EXE)"></a>
-  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk-2.0-portable.zip"><img src="./assets/2.0.6/download-zip.png" width="270" alt="앱과 한국어 설명서 다운로드 (ZIP)"></a>
+  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk.exe"><img src="./assets/2.0.7/download-exe.png" width="270" alt="Windows 실행 파일 다운로드 (EXE)"></a>
+  <a href="https://github.com/wparkbr/FontDesk-Releases/releases/latest/download/FontDesk-2.0-portable.zip"><img src="./assets/2.0.7/download-zip.png" width="270" alt="앱과 한국어 설명서 다운로드 (ZIP)"></a>
 </p>
 
 [모든 릴리즈 보기](https://github.com/wparkbr/FontDesk-Releases/releases)
